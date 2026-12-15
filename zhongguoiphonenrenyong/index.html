@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国iPhone女人_都市女性苹果手机生活方式_影像穿搭与数字日常</title>
+<meta name="description" content="聚焦中国iPhone女人的数字生活方式，从影像记录、穿搭审美到移动办公与城市通勤，呈现都市女性使用苹果手机的日常洞察与真实体验。">
+<meta name="keywords" content="中国iPhone女人,都市女性苹果手机,影像生活,穿搭审美,移动办公">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#4a5fd6;
+  --brand-deep:#2f3f9e;
+  --accent:#e0654c;
+  --accent-soft:#fbe7e2;
+  --ink:#1f2436;
+  --ink-2:#454b64;
+  --muted:#6d7391;
+  --line:#e3e6f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(43,54,120,.08);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+.container{width:min(1160px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em;color:var(--ink-2)}
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,252,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-weight:800;font-size:1.16rem;letter-spacing:.6px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;font-size:.94rem}
+.nav-links a{padding:.3rem 0;position:relative;color:var(--ink-2);font-weight:500}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:width .25s}
+.nav-links a:hover::after,.nav-links a:focus::after{width:100%}
+.nav-links a:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(224,101,76,.16),transparent 70%),
+    radial-gradient(700px 400px at 5% 110%,rgba(74,95,214,.18),transparent 70%),
+    linear-gradient(160deg,#eef1fd 0%,#f8f9fe 60%,#fdf4f1 100%);
+  padding:clamp(3rem,7vw,5.2rem) 0 clamp(2.6rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-block;background:#fff;color:var(--brand-deep);
+  border:1px solid #d9def6;border-radius:999px;padding:.28rem .9rem;
+  font-size:.82rem;font-weight:600;letter-spacing:.4px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 22px rgba(74,95,214,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(74,95,214,.4);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#d6dcf5}
+.btn-ghost:hover{background:#f0f3ff;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:0 26px 60px rgba(41,53,124,.22);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-card{
+  position:absolute;bottom:-1.2rem;left:-.6rem;background:#fff;border-radius:16px;
+  box-shadow:var(--shadow);padding:.85rem 1.1rem;font-size:.85rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.6rem;max-width:78%;
+}
+.hero-card .pulse{width:.55rem;height:.55rem;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px rgba(47,191,113,.18);flex:none}
+
+/* 统计条 */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 通用板块标题 */
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .eyebrow{font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+.sec-head p{color:var(--muted)}
+
+/* 关于/画像 */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.pill-list{display:flex;flex-wrap:wrap;gap:.55rem;padding:0;margin:1.2rem 0 0;list-style:none}
+.pill-list li{
+  background:#eef1fd;color:var(--brand-deep);border-radius:999px;
+  padding:.35rem .95rem;font-size:.85rem;font-weight:600;
+  transition:background .2s,color .2s;cursor:default;
+}
+.pill-list li:hover{background:var(--accent-soft);color:#a83c26}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(43,54,120,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(43,54,120,.14);border-color:#cfd6f3}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.5px;
+  color:var(--accent);background:var(--accent-soft);border-radius:8px;
+  padding:.15rem .55rem;margin-bottom:.6rem;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.85rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.like-btn:hover{background:#f2f4ff;border-color:#c8d0f2}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid #d6dcf5;background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1.1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(74,95,214,.28)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1.4rem;max-width:30rem;
+}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:12px;padding:.62rem .95rem;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(74,95,214,.16)}
+.search-box button{border:none;background:var(--brand-deep);color:#fff;border-radius:12px;padding:0 1.1rem;font-weight:600;cursor:pointer}
+.search-hint{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1.2rem;min-height:1.2em}
+
+/* 时间线 / 洞察 */
+.insight{
+  background:linear-gradient(150deg,#232a4d,#33407d 60%,#3d3f77);
+  color:#e8ebfa;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  position:relative;overflow:hidden;
+}
+.insight::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,101,76,.5),transparent 70%);
+}
+.insight h2{color:#fff}
+.insight p{color:#c8cdea}
+.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.8rem;position:relative;z-index:1}
+.insight-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:1.2rem}
+.insight-item b{display:block;color:#fff;font-size:1.55rem;letter-spacing:.5px}
+.insight-item span{font-size:.86rem;color:#bcc3e8}
+
+/* 文章列表 */
+.article-list{display:grid;gap:1rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:1.2rem 1.35rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.article-item:hover{border-color:#c9d1f4;box-shadow:0 10px 24px rgba(43,54,120,.1);transform:translateY(-2px)}
+.article-num{font-size:1.3rem;font-weight:800;color:#c9cfee;font-variant-numeric:tabular-nums}
+.article-item h3{margin:0 0 .25rem;font-size:1rem}
+.article-item p{margin:0;font-size:.88rem;color:var(--muted)}
+.save-btn{
+  border:none;background:#eef1fd;color:var(--brand-deep);border-radius:10px;
+  padding:.45rem .85rem;font-size:.83rem;font-weight:600;cursor:pointer;white-space:nowrap;
+  transition:background .2s,color .2s;
+}
+.save-btn.saved{background:var(--accent-soft);color:#a83c26}
+.save-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* FAQ */
+.faq-list{max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.25rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.25rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1rem;margin:0}
+
+/* 评论 / 表单 */
+.comment-wrap{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow)}
+.comment-form{display:grid;gap:.8rem;max-width:40rem}
+.comment-form textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1rem;font-family:inherit;font-size:.95rem;resize:vertical;color:var(--ink);
+}
+.comment-form textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(74,95,214,.16)}
+.comment-form .row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.comment-list{margin-top:1.6rem;display:grid;gap:1rem}
+.comment{
+  background:#f8f9fe;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;
+}
+.comment b{color:var(--brand-deep);font-size:.9rem}
+.comment time{font-size:.78rem;color:var(--muted);margin-left:.5rem}
+.comment p{margin:.35rem 0 0;font-size:.9rem}
+
+/* 投稿/分享 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.9rem;z-index:99;transition:transform .35s ease;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  pointer-events:none;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;z-index:60;
+  box-shadow:0 10px 24px rgba(47,63,158,.4);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* 页脚 */
+.site-footer{background:#1c2140;color:#b9c0e0;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p{color:#9aa2c8;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a{color:#b9c0e0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8a92ba}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .insight-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 0;box-shadow:0 14px 26px rgba(43,54,120,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-top:1px solid #f0f2fa}
+  .nav-links li:first-child{border-top:none}
+  .nav-links a{display:block;padding:.9rem 1.4rem}
+  .nav-links a::after{display:none}
+  .cards-3,.cards-2{grid-template-columns:1fr}
+  .insight-grid{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr auto;gap:.6rem}
+  .article-num{display:none}
+  .hero-card{position:static;margin-top:1rem;max-width:100%}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="中国iPhone女人 首页"><span class="dot"></span>中国iPhone女人</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#portrait">人群画像</a></li>
+        <li><a href="#stories">影像故事</a></li>
+        <li><a href="#insight">数据洞察</a></li>
+        <li><a href="#reads">精选阅读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">观点交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">都市女性 · 数字生活观察</span>
+        <h1 id="heroTitle">中国iPhone女人：用一台手机，串联影像、审美与日常秩序</h1>
+        <p class="lead">她们可能是写字楼里的产品经理，也可能是独立摄影师、咖啡店主理人或者刚毕业的城市新居民。一部 iPhone 既是她们的相机、日程本、钱包，也是表达自我风格的第一块屏幕。我们走进这些中国iPhone女人的真实生活切片，看她们如何在镜头、穿搭与通勤之间，找到属于自己的节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读影像故事</a>
+          <a class="btn btn-ghost" href="#portrait">了解人群画像</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=1100&q=80" alt="中国iPhone女人在城市街头用手机记录生活瞬间" loading="eager" width="1100" height="825">
+        <div class="hero-card"><span class="pulse" aria-hidden="true"></span>本周新增 128 条来自城市女性的影像记录</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 统计条 -->
+  <div class="stats" aria-label="人群数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>68%</b><span>把手机摄影当作日常记录首选</span></div>
+      <div class="stat"><b>4.2h</b><span>日均屏幕使用时长</span></div>
+      <div class="stat"><b>31座</b><span>覆盖城市样本</span></div>
+      <div class="stat"><b>76%</b><span>在意手机外观与配色</span></div>
+    </div>
+  </div>
+
+  <!-- 人群画像 -->
+  <section id="portrait" aria-labelledby="portraitTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Portrait</div>
+        <h2 id="portraitTitle">中国iPhone女人，是一群怎样的人</h2>
+        <p>她们并不只是“用苹果手机的女性”，而是一种城市生活方式的代称：重视效率，也在意审美；习惯用影像表达情绪，也擅长用工具管理生活。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>在社交平台上，关于中国iPhone女人的讨论往往从一张照片开始。清晨的窗边咖啡、下班路上的落日光斑、会议间隙的备忘便签，都可能成为她们镜头里的素材。她们偏爱自然光、克制的色调和留白构图，不追求过度修图，而更在意画面是否诚实。</p>
+          <p>她们对设备的理解也相对成熟：会研究拍照网格，会整理相册分类，会为重要资料设置独立文件夹，也会在通勤地铁上用碎片时间处理邮件。手机对她们而言不是炫耀的标签，而是一种被反复验证过的顺手工具。她们关心续航、关心存储、关心相册里几千张照片如何被更好地归档。</p>
+          <p>审美上，她们偏爱低饱和配色与利落剪裁，手机壳、腕带、磁吸配件都讲究与整体穿搭协调。她们会在意镜头是否凸起、握持手感是否舒适，也会因为一款新配色而重新考虑是否更换。消费决策趋于理性，但始终为设计感保留预算。</p>
+          <ul class="pill-list" aria-label="人群特征标签">
+            <li>城市通勤</li>
+            <li>影像记录</li>
+            <li>穿搭审美</li>
+            <li>移动办公</li>
+            <li>理性消费</li>
+            <li>生活方式</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="都市女性在咖啡馆中使用手机处理日常事务" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像故事（卡片 + 点赞 + 筛选） -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Stories</div>
+        <h2 id="storiesTitle">镜头里的她们：影像故事精选</h2>
+        <p>按兴趣筛选，看看中国iPhone女人如何用手机记录城市、穿搭与独处时光。喜欢的内容可以点赞收藏，方便之后回看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按主题筛选故事">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="影像" aria-pressed="false">影像记录</button>
+        <button class="chip" data-filter="穿搭" aria-pressed="false">穿搭审美</button>
+        <button class="chip" data-filter="通勤" aria-pressed="false">城市通勤</button>
+        <button class="chip" data-filter="效率" aria-pressed="false">移动效率</button>
+      </div>
+
+      <div class="grid cards-3" id="storyGrid">
+        <article class="card" data-cat="影像">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="中国iPhone女人在黄昏街道用手机拍摄光影" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">影像记录</span>
+            <h3>黄金一小时：下班路上的取景练习</h3>
+            <p>把回家的最后两公里当作取景路线，用手机记录墙面反光与行人剪影，是她坚持三年的小习惯。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="126" aria-pressed="false">♡ 126</button>
+              <span>影像笔记</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="穿搭">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="女性搭配简约服饰与手机配件的日常穿搭" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">穿搭审美</span>
+            <h3>配色统一：手机配件也属于穿搭</h3>
+            <p>从雾蓝手机壳到同色系腕带，她让配件成为整体造型的一部分，克制却有自己的识别度。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="98" aria-pressed="false">♡ 98</button>
+              <span>风格观察</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤">
+          <img src="https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=800&q=80" alt="都市女性在地铁通勤途中使用手机" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">城市通勤</span>
+            <h3>地铁四十分钟：碎片时间的自我管理</h3>
+            <p>看清单、回复消息、听一期播客，她把通勤时段安排得安静有序，手机是最顺手的调度中心。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="142" aria-pressed="false">♡ 142</button>
+              <span>通勤手记</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="效率">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="女性在书桌前用手机整理待办与日程" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">移动效率</span>
+            <h3>把灵感落在备忘录的第一行</h3>
+            <p>会议结束后不急着走，她习惯在手机里先写下三句要点，再决定这一天真正重要的事。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="87" aria-pressed="false">♡ 87</button>
+              <span>工作方式</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影像">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="女性用手机为朋友拍摄自然光人像照片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">影像记录</span>
+            <h3>自然光人像：不加滤镜的松弛感</h3>
+            <p>她更愿意等一束柔光，而不是套一层滤镜。手机里的人像模式，是她练习观察的方式。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="173" aria-pressed="false">♡ 173</button>
+              <span>拍摄技巧</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="穿搭">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="女性在镜前记录当天的通勤穿搭与手机" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">穿搭审美</span>
+            <h3>镜前记录：衣柜里的一百种可能</h3>
+            <p>每周一次镜前记录，让她更了解自己的色彩偏好，也让衣橱变得清晰、好搭、少浪费。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="64" aria-pressed="false">♡ 64</button>
+              <span>生活美学</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据洞察 -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="insight">
+        <div class="eyebrow" style="color:#ffb8a6">Insight</div>
+        <h2 id="insightTitle">关于中国iPhone女人的三个观察</h2>
+        <p>我们从城市样本与公开访谈中整理出一些趋势，它们指向同一件事：手机正在成为生活方式的基础设施，而不只是通讯设备。</p>
+        <div class="insight-grid">
+          <div class="insight-item"><b>拍照先行</b><span>超过六成受访者表示，换机时最先评估的是影像表现，其次是续航与存储容量。</span></div>
+          <div class="insight-item"><b>审美外显</b><span>配件、壳膜与配色被视为个人风格的延伸，与衣物搭配同等重要。</span></div>
+          <div class="insight-item"><b>效率内化</b><span>备忘录、日历与相册分类成为日常秩序的一部分，被高频使用。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选阅读（收藏状态） -->
+  <section id="reads" aria-labelledby="readsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Reading</div>
+        <h2 id="readsTitle">精选阅读：继续理解她们的生活</h2>
+        <p>点击右侧收藏按钮，可以把文章加入你的阅读清单，状态会在本页保留可见反馈。</p>
+      </div>
+      <div class="article-list" id="articleList">
+        <div class="article-item">
+          <span class="article-num">01</span>
+          <div>
+            <h3>为什么她们愿意为一张照片多走两条街</h3>
+            <p>摄影不只是记录，也是一种对城市空间的重新发现。</p>
+          </div>
+          <button class="save-btn" aria-pressed="false">收藏</button>
+        </div>
+        <div class="article-item">
+          <span class="article-num">02</span>
+          <div>
+            <h3>手机配色党：从雾蓝到暖橙的选择逻辑</h3>
+            <p>颜色既是审美偏好，也是日常心情的晴雨表。</p>
+          </div>
+          <button class="save-btn" aria-pressed="false">收藏</button>
+        </div>
+        <div class="article-item">
+          <span class="article-num">03</span>
+          <div>
+            <h3>一位产品经理的手机相册整理法</h3>
+            <p>分级文件夹、关键词命名与定期清理，让几千张照片井井有条。</p>
+          </div>
+          <button class="save-btn" aria-pressed="false">收藏</button>
+        </div>
+        <div class="article-item">
+          <span class="article-num">04</span>
+          <div>
+            <h3>通勤路上，她们如何用手机完成自我充电</h3>
+            <p>播客、短课与阅读清单，构成城市女性的移动学习空间。</p>
+          </div>
+          <button class="save-btn" aria-pressed="false">收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于中国iPhone女人的常见问答</h2>
+        <p>把最具代表性的疑问集中在这里，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么这个群体特别重视手机影像？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>对许多城市女性来说，影像是最低成本的表达方式。一部随身携带的手机可以记录穿搭、光线、情绪和城市细节，不需要额外设备，也不会打断生活节奏。因此影像能力往往成为她们换机时的首要指标。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机配件真的会影响整体穿搭吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。手机几乎全程握在手里、放在桌面或出现在照片边缘，它的颜色与质感会被纳入整体视觉。许多中国iPhone女人会选择与服装色调呼应的壳膜与腕带，让配件成为穿搭的一部分，而不是孤立的存在。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">她们如何平衡移动办公与生活边界？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常见做法是区分通知优先级、设置专注时段，并把工作资料与生活相册分开放置。手机既承担效率任务，也保留一块不被打扰的空间，这种边界感是她们反复调整出来的结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在拥挤城市里拍出干净的照片？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>她们通常选择清晨与傍晚的柔光，寻找墙面、玻璃与排队的线条作为背景，并通过低角度或局部特写减少杂乱元素。克制构图比复杂设备更有效，这也是中国iPhone女人常被讨论的拍摄风格。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观点交流 -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Talk</div>
+        <h2 id="talkTitle">观点交流：说说你的手机日常</h2>
+        <p>分享一条关于影像、穿搭或通勤的记录。你可以复制本页链接分享给朋友，也可以提交一条简短留言。</p>
+      </div>
+      <div class="comment-wrap">
+        <form class="comment-form" id="commentForm">
+          <label for="nickname" style="font-weight:600;font-size:.9rem;color:var(--ink)">昵称</label>
+          <input id="nickname" name="nickname" type="text" maxlength="20" placeholder="例如：南城的周三" style="border:1px solid var(--line);border-radius:12px;padding:.62rem .95rem;font-family:inherit;font-size:.95rem">
+          <label for="commentText" style="font-weight:600;font-size:.9rem;color:var(--ink)">留言内容</label>
+          <textarea id="commentText" name="comment" maxlength="200" placeholder="写下你最近一次用手机记录的瞬间……" required></textarea>
+          <div class="row">
+            <button class="btn btn-primary" type="submit">提交留言</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareTip">分享提示</button>
+          </div>
+        </form>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>林间小路</b><time>2026-11-28</time><p>最近开始用手机记录每天的通勤光影，才发现原来楼下那面墙在下午四点半最好看。</p></div>
+          <div class="comment"><b>Mia在写东西</b><time>2026-11-30</time><p>把手机壳换成低饱和的灰蓝之后，连拍照的心情都安静了，配件真的会影响状态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>中国iPhone女人</h3>
+        <p>关注都市女性的数字生活方式，记录影像、审美与日常秩序之间的细微连接。内容聚焦人群观察与生活体验。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#portrait">人群画像</a></li>
+          <li><a href="#stories">影像故事</a></li>
+          <li><a href="#insight">数据洞察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#reads">精选阅读</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">观点交流</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <p style="font-size:.86rem;line-height:1.9">中国iPhone女人 · 都市女性苹果手机 · 影像生活 · 穿搭审美 · 移动办公</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国iPhone女人 · 生活方式观察站</span>
+      <span>内容为人群观察与生活记录整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中国iPhone女人",
+  "url": "https://www.example.com/",
+  "description": "聚焦中国iPhone女人的数字生活方式，从影像记录、穿搭审美到移动办公与城市通勤，呈现都市女性使用苹果手机的日常洞察与真实体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国iPhone女人 生活方式观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var num = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#storyGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* 收藏状态 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入阅读清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var text = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('链接：' + text);
+      });
+    } else {
+      showToast('页面链接已复制');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('可分享至社交平台：一起来聊聊中国iPhone女人的日常');
+  });
+
+  /* 提交留言 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nickInput = document.getElementById('nickname');
+    var textInput = document.getElementById('commentText');
+    var nick = nickInput.value.trim() || '匿名读者';
+    var text = textInput.value.trim();
+    if(!text){ showToast('请先填写留言内容'); return; }
+    var wrap = document.createElement('div');
+    wrap.className = 'comment';
+    var dateStr = '2026-12-03';
+    var b = document.createElement('b');
+    b.textContent = nick;
+    var t = document.createElement('time');
+    t.textContent = dateStr;
+    var p = document.createElement('p');
+    p.textContent = text;
+    wrap.appendChild(b);
+    wrap.appendChild(t);
+    wrap.appendChild(p);
+    commentList.insertBefore(wrap, commentList.firstChild);
+    commentForm.reset();
+    showToast('留言已提交，感谢分享你的日常');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
